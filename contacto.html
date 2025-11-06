@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Plasencia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+    <section class="hero">
+            <div class="hero-content">
+                <h1>PLASENCIA</h1>
+                <h2>La perla del Valle del Jerte</h2>
+            </div>
+        </section>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="historia.html">HISTORIA</a></li>
+            <li><a href="tradiciones.html">TRADICIONES</a></li>
+            <li><a href="datosEstadistico.html">DATOS</a></li>
+            <li><a href="informacionTuristica.html">TURISMO</a></li>
+            <li><a href="contenidoMultimedia.html">MULTIMEDIA</a></li>
+            <li><a href="contacto.html" class="active">CONTACTO</a></li>
+        </ul>
+    </nav>
+<main>
+    <section class="content">
+        <div class="container">
+            <h2>Formulario de Contacto</h2>
+            <p>¿Tienes preguntas o sugerencias sobre Plasencia? Nos encantaría escucharte. Rellena este formulario y nos pondremos en contacto contigo lo antes posible.</p>
+
+            <div class="contact-grid">
+
+                <form method="post" action="procesar_formulario.php" class="contact-form">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre completo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="tu.email@ejemplo.com">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Escriba aquí su mensaje..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivo">Motivo de Contacto *</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">-- Selecciona un motivo --</option>
+                            <option value="turismo">Información Turística</option>
+                            <option value="eventos">Eventos y Festividades</option>
+                            <option value="alojamiento">Alojamiento</option>
+                            <option value="gastronomia">Gastronomía</option>
+                            <option value="otros">Otros</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tipo de Consulta *</label>
+                        <div class="radio-group">
+                            <div>
+                                <input type="radio" id="general" name="tipo_consulta" value="general" required>
+                                <label for="general">General</label>
+                            </div>
+                            <div>
+                                <input type="radio" id="reserva" name="tipo_consulta" value="reserva">
+                                <label for="reserva">Reserva</label>
+                            </div>
+                            <div>
+                                <input type="radio" id="sugerencia" name="tipo_consulta" value="sugerencia">
+                                <label for="sugerencia">Sugerencia</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="si">
+                        <label for="newsletter">Deseo recibir información y newsletter</label>
+                    </div>
+
+                    <div class="accommodation-links-centered">
+                        <button type="submit" class="btn-secondary"><i class="fa-solid fa-paper-plane"></i>ENVIAR</button>
+                        <button type="reset" class="btn-secondary"><i class="fa-solid fa-broom"></i>LIMPIAR</button>
+                    </div>
+                </form>
+
+                <div class="contact-details">
+                    <h3>Información de Contacto</h3>
+                    
+                    <div class="info-box-styled">
+                        <p><i class="fa-solid fa-map-marker-alt"></i> <strong>Dirección:</strong> Plaza Mayor, 1</p>
+                        <p><i class="fa-solid fa-phone"></i> <strong>Teléfono:</strong> +34 927 42 38 43</p>
+                        <p><i class="fa-solid fa-envelope"></i> <strong>Email:</strong> turismo@plasencia.es</p>
+                        <p><i class="fa-solid fa-clock"></i> <strong>Horario:</strong> L-V 09:00-14:00 / 16:00-19:00</p>
+                        <p><i class="fa-solid fa-calendar-alt"></i> <strong>Fin de semana:</strong> S-D 09:00-14:00</p>
+                    </div>
+                    </div>
+
+            </div> </div>
+    </section>
+</main>
+
+    <footer>
+    <div class="footer-content">
+        
+        <div class="social-links">
+            <a href="https://www.facebook.com/AytoPlasencia/?locale=es_ES" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/aytoplasencia/?hl=es" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/Ayto_Plasencia" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.youtube.com/channel/UC-GNrQpP1yfZDTxHRdl1nbg" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <div class="footer-text">
+            <p class="copyright">&copy; 2025 river0e. TODOS LOS DERECHOS RESERVADOS.</p>
+            
+            <div class="footer-disclaimer">
+                <p>
+                    Este sitio web es un proyecto académico. No tiene ningún fin comercial
+                    ni ánimo de lucro. Las imágenes y recursos gráficos utilizados en este
+                    sitio han sido recopilados de diversas fuentes públicas de Internet.
+                </p>
+                <p>
+                    Si usted es el propietario de los derechos de autor de alguna imagen.
+                    contacte con nosotros en mj.castro.rivero@gmail.com y será retirada de inmediato.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
